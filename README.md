@@ -89,6 +89,7 @@ for details on registration and commodity codes):
 
 ## Learning Resources
 
+- [Bid/No-Bid Decision Checklist](https://github.com/1297ABY5/bid-no-bid-decision-checklist) — Markdown checklist with 5 knockout checks and 12 weighted criteria for deciding whether to bid on a tender or RFP.
 - [Capability statement guide (with template)](https://www.civiccontracts.com/blog/capability-statement-guide)
 - [Contract vehicles 101 (GSA Schedule, GWAC, IDIQ, BPA)](https://www.civiccontracts.com/blog/contract-vehicles-101)
 - [Federal vs state vs local contracting](https://www.civiccontracts.com/blog/federal-vs-state-vs-local-contracting)
