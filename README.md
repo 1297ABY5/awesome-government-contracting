@@ -86,6 +86,11 @@ for details on registration and commodity codes):
 - [Civic AI](https://www.civiccontracts.com) — search federal, state, and local opportunities in plain English with alerts.
 - [SAM.gov](https://sam.gov) — official registration and opportunity search.
 - [beta.SAM legacy resources](https://open.gsa.gov/) — GSA open technology and APIs.
+- [Contract Flow](https://www.shaavir.com/tools/contract-flow/) — free map of FY2026 federal contract spending across 32 NAICS industries, with top agencies, five-year trends, and leading suppliers (by Shaavir).
+- [Labor Rate Checker](https://www.shaavir.com/tools/labor-rate-checker) — free comparison of GSA CALC+ ceiling rates with BLS median wages (by Shaavir).
+- [Wrap Rate Calculator](https://www.shaavir.com/tools/wrap-rate-calculator) — free fully burdened labor rate calculator compared with GSA ceilings (by Shaavir).
+- [Burn Rate Calculator](https://www.shaavir.com/tools/burn-rate-cliff/) — free check of a contract's obligations against its ceiling and months remaining (by Shaavir).
+- [SBA Size Standard Checker](https://www.shaavir.com/tools/sba-size-standard-checker) — free check of whether a business is small for a NAICS code (by Shaavir).
 
 ## Learning Resources
 
